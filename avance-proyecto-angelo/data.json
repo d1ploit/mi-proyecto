@@ -1,0 +1,20 @@
+{
+  "administrador": {
+    "nombre": "Angelo Flore",
+    "edad": 25,
+    "cargo": "Administrador"
+  },
+  "productos": [],
+  "ventas": [],
+  "metodosPago": [
+    "Efectivo",
+    "Transferencia",
+    "Pago móvil"
+  ],
+  "configuracion": {
+    "moneda": "USD",
+    "almacenamiento": "localStorage",
+    "stockMinimo": 5,
+    "version": 1
+  }
+}
